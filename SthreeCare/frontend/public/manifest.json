@@ -1,0 +1,16 @@
+{
+  "name": "SthreeCare - Menstrual Health Assistant",
+  "short_name": "SthreeCare",
+  "description": "AI-powered menstrual health and wellness assistant in Telugu and English",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf4ff",
+  "theme_color": "#a855c7",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
